@@ -1,0 +1,134 @@
+{
+  "info": {
+    "name": "Question 3 - Blockchain Transaction API",
+    "description": "API collection for testing blockchain transaction endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["health"]
+        },
+        "description": "Check if the service is running"
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Tables",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/tables",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "tables"]
+        },
+        "description": "Fetch all valid tables from the JSON schema structure"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Average Gas Price",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/average-gas-price",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "average-gas-price"]
+        },
+        "description": "Calculate and return the average gas price from all transactions"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Transactions Per Block",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/transactions-per-block",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "transactions-per-block"]
+        },
+        "description": "Get the number of transactions in each block"
+      },
+      "response": []
+    },
+    {
+      "name": "Transform Data (10 Recent)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/transform",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "transform"]
+        },
+        "description": "Get the 10 most recent transactions with specific fields removed (Max Priority Fee Per Gas, Status, Max Fee Per Gas, Nonce, Gas Used)"
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Block Details",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/block-details",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "block-details"]
+        },
+        "description": "Get detailed information for all blocks including timestamp, average gas price, and transaction count"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Block by Number",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/block/23840964",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "block", "23840964"]
+        },
+        "description": "Get details for a specific block number (timestamp and transaction count). Change the block number in the URL to test different blocks."
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ]
+}
